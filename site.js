@@ -8,7 +8,7 @@ const number = new Intl.NumberFormat("ru-RU");
 document.documentElement.dataset.season = seasonName;
 const heroImage = document.querySelector("[data-season-hero]");
 if (heroImage && settings.photo) {
-  heroImage.addEventListener("error", () => { heroImage.src = "dream-cover.png"; }, { once: true });
+  heroImage.addEventListener("error", () => { heroImage.src = "dream-facade-original.png"; }, { once: true });
   heroImage.src = settings.photo;
 }
 const reviewList = find("review-list");
