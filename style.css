@@ -187,3 +187,36 @@ nav a[aria-current=page]{color:var(--accent);text-decoration:underline;text-unde
 .reviews-page .review-grid{align-items:start}
 .reviews-page .review-grid blockquote{white-space:pre-wrap;overflow-wrap:anywhere}
 .reviews-page .review-grid time{display:block}
+
+.brand-logo{flex-shrink:0;padding-block:4px}
+.brand-logo img{display:block;width:clamp(124px,16vw,168px);height:auto}
+
+.hero-facade{
+  min-height:0;
+  background:radial-gradient(ellipse at 82% 50%, #352419, transparent 62%),#191511;
+}
+.hero-facade::before{content:none}
+.hero-facade .hero-inner{
+  display:grid;
+  grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items:center;
+  gap:clamp(24px, 5vw, 72px);
+  padding-block:clamp(32px, 6vw, 74px);
+}
+.hero-facade .hero-image{
+  position:relative;
+  inset:auto;
+  z-index:auto;
+  width:100%;
+  height:auto;
+  box-sizing:border-box;
+  overflow:hidden;
+  border:1px solid #ffc06455;
+  border-radius:16px;
+  box-shadow:0 18px 48px #0e090780;
+}
+.hero-facade .hero-image img{width:100%;height:auto;object-fit:contain}
+@media(max-width:740px){
+  .hero-facade .hero-inner{grid-template-columns:1fr}
+  .hero-facade .hero-image{max-width:600px}
+}
